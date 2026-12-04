@@ -48,16 +48,16 @@
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@resvg/resvg-js": "2.6.2",
-    "eslint": "10.14.0",
+    "eslint": "10.15.0",
     "eslint-plugin-astro": "3.2.1",
     "globals": "17.14.0",
-    "markdownlint-cli2": "0.24.0",
-    "playwright": "1.65.0",
-    "prettier": "3.9.10",
+    "markdownlint-cli2": "0.24.2",
+    "playwright": "1.65.1",
+    "prettier": "3.10.1",
     "prettier-plugin-astro": "1.1.2",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.72.1",
-    "wrangler": "4.158.0"
+    "typescript-eslint": "8.74.0",
+    "wrangler": "4.167.0"
   },
   "overrides": {
     "katex": "$katex",
