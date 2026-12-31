@@ -70,7 +70,7 @@ digraph CareerPaths {
 		digital -> process [style=invis];
 	}
 
-	testval -> embedded [ltail=cluster_system, lhead=cluster_embedded];
-	embedded -> analog [ltail=cluster_embedded, lhead=cluster_analog];
-	analog -> digital [ltail=cluster_analog, lhead=cluster_silicon];
+	testval -> embedded [ltail=cluster_system, lhead=cluster_embedded, style=invis];
+	embedded -> analog [ltail=cluster_embedded, lhead=cluster_analog, style=invis];
+	analog -> digital [ltail=cluster_analog, lhead=cluster_silicon, style=invis];
 }
