@@ -161,7 +161,6 @@ button[data-open-modal] kbd {
 	display: grid;
 	gap: 2.5rem;
 	margin-top: 0.5rem;
-	counter-reset: eep-fig;
 }
 /* Starlight adds a top margin to every block after the first. In this grid
    it would drop the cards 16px below the figure at 1280. */
