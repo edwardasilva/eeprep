@@ -1,0 +1,66 @@
+\documentclass[dvisvgm,border=6pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{ss4-regular.ttf}[Path=../tex-fonts/, BoldFont=ss4-semibold.ttf]
+\usepackage{xcolor}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{eepink}{HTML}{1F2328}
+\definecolor{eepmute}{HTML}{6E7781}
+\definecolor{eeprule}{HTML}{8C959F}
+\begin{document}
+\begin{tikzpicture}[font=\normalsize, color=eepink]
+  % Top: Bode magnitude plot
+  \begin{scope}[yshift=3.45cm]
+    \begin{semilogxaxis}[
+      width=7.2cm,
+      height=3.5cm,
+      ylabel={$|H|$ (dB)},
+      xmin=0.05, xmax=50,
+      ymin=-38, ymax=12,
+      xtick={0.1,1,10},
+      xticklabels={},
+      ytick={0,-20,-30},
+      grid=major,
+      major grid style={color=eeprule, dashed, line width=0.4pt},
+      axis line style={color=eepmute},
+      tick style={color=eepmute},
+      label style={font=\small, color=eepink},
+      tick label style={font=\small, color=eepink},
+    ]
+      \addplot[color=eepink, line width=1.2pt, samples=160, domain=0.05:50]
+        {-10*log10(1 + x^2)};
+      \draw[color=eepmute, dotted, line width=0.9pt] (axis cs:1,-38) -- (axis cs:1,-3) -- (axis cs:0.05,-3);
+      \addplot[only marks, mark=*, mark size=2pt, color=eepink] coordinates {(1,-3)};
+      \node[anchor=south west, font=\small, color=eepink] at (axis cs:1.25,-2.5) {$-3\,\mathrm{dB}$ at $f_c$};
+      \node[anchor=north east, font=\small, color=eepink] at (axis cs:11,-21) {$-20\,\mathrm{dB/dec}$};
+    \end{semilogxaxis}
+  \end{scope}
+
+  % Bottom: Bode phase plot
+  \begin{scope}[yshift=0cm]
+    \begin{semilogxaxis}[
+      width=7.2cm,
+      height=3.2cm,
+      xlabel={Normalized frequency $f / f_c$},
+      ylabel={$\angle H$ (deg)},
+      xmin=0.05, xmax=50,
+      ymin=-98, ymax=12,
+      xtick={0.1,1,10},
+      xticklabels={$0.1$,$1$,$10$},
+      ytick={0,-45,-90},
+      grid=major,
+      major grid style={color=eeprule, dashed, line width=0.4pt},
+      axis line style={color=eepmute},
+      tick style={color=eepmute},
+      label style={font=\small, color=eepink},
+      tick label style={font=\small, color=eepink},
+    ]
+      \addplot[color=eepink, line width=1.2pt, samples=160, domain=0.05:50]
+        {-atan(x)};
+      \draw[color=eepmute, dotted, line width=0.9pt] (axis cs:1,-98) -- (axis cs:1,-45) -- (axis cs:0.05,-45);
+      \addplot[only marks, mark=*, mark size=2pt, color=eepink] coordinates {(1,-45)};
+      \node[anchor=south west, font=\small, color=eepink] at (axis cs:1.25,-43) {$-45^\circ$ at $f_c$};
+    \end{semilogxaxis}
+  \end{scope}
+\end{tikzpicture}
+\end{document}

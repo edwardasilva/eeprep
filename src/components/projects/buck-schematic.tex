@@ -1,16 +1,16 @@
-\documentclass[border=6pt]{standalone}
-\usepackage[T1]{fontenc}
-\usepackage{tgtermes}
+\documentclass[dvisvgm,border=6pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{ss4-regular.ttf}[Path=../tex-fonts/, BoldFont=ss4-semibold.ttf]
 \usepackage{xcolor}
 \usepackage[american]{circuitikz}
 \definecolor{eepink}{HTML}{1F2328}
 \definecolor{eepmute}{HTML}{6E7781}
 \definecolor{eeprule}{HTML}{8C959F}
 \begin{document}
-\begin{tikzpicture}[font=\small, color=eepink]
+\begin{tikzpicture}[font=\normalsize, color=eepink]
   % Dashed switching hot loop enclosing Cin, Q1, and Q2
   \draw[dashed, color=eepmute, rounded corners=2pt] (0.95, 0.30) rectangle (4.05, 3.25);
-  \node[anchor=south, font=\scriptsize, color=eepmute] at (2.50, 3.30) {hot loop};
+  \node[anchor=south, font=\footnotesize, color=eepmute] at (2.50, 3.30) {hot loop};
 
   % Input source with + at the top and - at the bottom ground return
   \draw (0, 2.75) to[V, l_=$V_{\mathrm{in}}$] (0, 0.55);

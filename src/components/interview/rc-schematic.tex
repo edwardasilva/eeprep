@@ -1,0 +1,26 @@
+\documentclass[dvisvgm,border=6pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{ss4-regular.ttf}[Path=../tex-fonts/, BoldFont=ss4-semibold.ttf]
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage[american]{circuitikz}
+\definecolor{eepink}{HTML}{1F2328}
+\definecolor{eepmute}{HTML}{6E7781}
+\definecolor{eeprule}{HTML}{8C959F}
+\begin{document}
+\begin{tikzpicture}[font=\normalsize, color=eepink]
+  \draw (0.7, 2.4) to[R, l=$R$, o-*] (3.5, 2.4) coordinate (out)
+        to[short, -o] (4.6, 2.4);
+  \draw (out) to[C, l=$C$, *-*] (3.5, 0.4) coordinate (gnd);
+  \draw (0.7, 0.4) to[short, o-*] (gnd) to[short, -o] (4.6, 0.4);
+  \draw (gnd) node[ground]{};
+  \node[anchor=east, font=\small] at (0.60, 2.4) {$+$};
+  \node[anchor=east, font=\small] at (0.60, 0.4) {$-$};
+  \node[anchor=east] at (0.50, 1.4) {$V_{\mathrm{in}}$};
+  \node[anchor=west, font=\small] at (4.70, 2.4) {$+$};
+  \node[anchor=west, font=\small] at (4.70, 0.4) {$-$};
+  \node[anchor=west] at (4.80, 1.4) {$V_{\mathrm{out}}$};
+  \node[anchor=north, font=\small, color=eepink] at (2.65, -0.55)
+    {$H(j\omega) = \dfrac{1}{1 + j(f/f_c)}, \quad f_c = \dfrac{1}{2\pi R C}$};
+\end{tikzpicture}
+\end{document}
