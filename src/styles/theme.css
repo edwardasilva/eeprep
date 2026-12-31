@@ -415,6 +415,10 @@ figure.eep-fig {
 }
 
 /* ---------- 10. Code (Expressive Code styleOverrides cover the frame; these are fallbacks) ---------- */
+pre,
+pre.wrap {
+	font-family: var(--eep-font-mono);
+}
 .expressive-code .frame {
 	border-radius: var(--eep-radius);
 }
