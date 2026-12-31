@@ -11,7 +11,7 @@ import DraftFigure from '../../../../components/resume/DraftFigure.astro';
 import StagesFigure from '../../../../components/resume/StagesFigure.astro';
 import DoorFigure from '../../../../components/resume/DoorFigure.astro';
 
-Alex Doe, a made-up student, starts with a first draft that a screener would skip, and each step below names what to edit and why. The end product is the one-page PDF shown in the [[Resume#Alex's finished page|section on Alex's finished page]] on the resume page, built from a data file you can copy and fill in.
+Alex Doe, a made-up student, starts with a first draft that a screener would skip, and each step below names what to edit and why. The end product is the one-page PDF shown in [[Resume#Alex's finished page|Alex's finished page]], built from a data file you can copy and fill in.
 
 Projects earn the first interview, because they are what a student has before anyone has paid them to do engineering. Once you have an internship, a co-op, or other technical work, Experience moves above Projects and takes the most room. A reader wants to know what value you added somewhere, and a paid role answers that in a way a class project cannot. Alex's page below is a projects page because Alex has no internship or other technical work yet. The section on when experience takes over shows what happens once that changes.
 
@@ -27,7 +27,7 @@ Projects earn the first interview, because they are what a student has before an
 
 ## Start with an inventory
 
-Before you touch a template, list everything: class labs where you built or measured something, club builds, repairs, and every job. This list is the start of your master resume, the one file that holds everything you have done. The [[Workshop#Project inventory for students with no experience|section on the project inventory for students with no experience]] on the workshop page has the form. Alex's list came to two builds (a CubeSat power board and a bench data logger), a retail job, three upper-level courses, a club, and an honor society. That is enough for one page.
+Before you touch a template, list everything: class labs where you built or measured something, club builds, repairs, and every job. This list is the start of your master resume, the one file that holds everything you have done. [[Workshop#Project inventory for students with no experience|The project inventory for students with no experience]] has the form. Alex's list came to two builds (a CubeSat power board and a bench data logger), a retail job, three upper-level courses, a club, and an honor society. That is enough for one page.
 
 ## The first draft
 
@@ -37,7 +37,7 @@ Alex's first draft opens with an objective, leads with the retail job, says "wor
 
 1. Cut the objective. [The r/EngineeringResumes wiki keeps a summary only for senior engineers, career changers, and people returning from a gap](https://www.reddit.com/r/EngineeringResumes/wiki/index/). It says nothing about an objective, and I cut one too. If you keep one, make it one line that names the role you want.
 2. Move Projects above Experience. Alex has no internship or other technical work yet, so the order is Education, Projects, Experience, Skills. That is [the wiki's order for a student with no technical work experience](https://www.reddit.com/r/EngineeringResumes/wiki/index/). The retail job keeps its two bullets, because the page has room for them.
-3. Rewrite every bullet with XYZ, CAR, or STAR, the three formulas in the [[Resume#Bullets|bullets]] section on the resume page. "Worked on a buck converter for a CubeSat using LTspice and KiCad" becomes "Designed a [X] W CubeSat buck converter in KiCad and LTspice, measured at [X]% efficiency on an electronic load". That is the short, action-first form. For a measured result, I recommend putting the number first. Written that way, it reads "Reached [X]% efficiency on an electronic load with a [X] W CubeSat buck converter designed in KiCad and LTspice". Both bullets in the data file below put the number first. The [[Hardware#Hardware builds that count|hardware builds that count]] section on the hardware page has longer lines for the same kind of build.
+3. Rewrite every bullet with XYZ, CAR, or STAR, the three formulas in the [[Resume#Bullets|bullets]] guide. "Worked on a buck converter for a CubeSat using LTspice and KiCad" becomes "Designed a [X] W CubeSat buck converter in KiCad and LTspice, measured at [X]% efficiency on an electronic load". That is the short, action-first form. For a measured result, I recommend putting the number first. Written that way, it reads "Reached [X]% efficiency on an electronic load with a [X] W CubeSat buck converter designed in KiCad and LTspice". Both bullets in the data file below put the number first. the [[Hardware#Hardware builds that count|hardware builds that count]] guide has longer lines for the same kind of build.
 4. Put the dates at the right margin, with one style in each section. Alex dates the retail job by month and the projects by semester, because each project ran less than a year. That is my rule: jobs by month, and projects by semester unless one runs longer than a year, which moves the whole Projects section to months. [The wiki is stricter and says that if you use months, do not mix them with semesters or seasons](https://www.reddit.com/r/EngineeringResumes/wiki/index/). Alex's page follows my rule instead.
 5. Cut the soft skills, Microsoft Office, and the references line. Teamwork shows up in an interview, not in a list, and [every skill that stays needs a bullet behind it](https://ecs.grainger.illinois.edu/student-resources/resumes-letters/resumes).
 
@@ -45,7 +45,7 @@ Every [X] is a number Alex measures on the bench. If you do not have the number 
 
 ## The finished page
 
-The result is the finished page figure in the [[Resume#Alex's finished page|section on Alex's finished page]] on the resume page. It has one column, a centered header, Projects above Experience, and two labeled skill lines where every tool appears in a bullet. Download [the finished PDF](https://github.com/edwardasilva/resume-generator/blob/main/examples/Alex-Doe-Resume.pdf) to see the real page.
+The result is the finished page figure in [[Resume#Alex's finished page|Alex's finished page]]. It has one column, a centered header, Projects above Experience, and two labeled skill lines where every tool appears in a bullet. Download [the finished PDF](https://github.com/edwardasilva/resume-generator/blob/main/examples/Alex-Doe-Resume.pdf) to see the real page.
 
 The page is built from one data file. [resume-generator](https://github.com/edwardasilva/resume-generator) reads it and does the layout, so the content is all you write. Here is the projects block from [Alex's data file](https://github.com/edwardasilva/resume-generator/blob/main/examples/alex.json):
 
@@ -64,7 +64,7 @@ The page is built from one data file. [resume-generator](https://github.com/edwa
 ]
 ```
 
-Unzip the latest release, replace Alex's details in `resume.json` with yours, and run `./run`. It writes `[Name]-Resume.pdf`, fits it onto one page, and checks that the text extracts cleanly. The [[Resume#Build your resume|section on building your resume]] on the resume page has the download steps. If a bullet spills a word or two onto a second line, shorten it to one line or add a detail that fills the second line, then run `./run` again.
+Unzip the latest release, replace Alex's details in `resume.json` with yours, and run `./run`. It writes `[Name]-Resume.pdf`, fits it onto one page, and checks that the text extracts cleanly. [[Resume#Build your resume|Building your resume]] has the download steps. If a bullet spills a word or two onto a second line, shorten it to one line or add a detail that fills the second line, then run `./run` again.
 
 ## When experience takes over
 
@@ -84,7 +84,7 @@ Three things change as you go. Education stays at the top through graduation, an
 
 Once you have an internship or other technical work, give that work the bullets with the biggest numbers. Keep the one or two projects you can still defend line by line, and let the rest go. When employers choose between two equal candidates, [an internship with them or in their industry weighs most](https://www.naceweb.org/talent-acquisition/candidate-selection/internship-experience-often-the-deciding-factor-between-equal-candidates). The internship is also the work an interview asks you to explain.
 
-The first-year page has empty space at the bottom, which is fine in your first year. Fill it later with content, such as a lab or a club build, and keep the spacing within the limits in the [[Resume#Layout|layout]] section on the resume page.
+The first-year page has empty space at the bottom, which is fine in your first year. Fill it later with content, such as a lab or a club build, and keep the spacing within the limits in the [[Resume#Layout|layout]] guide.
 
 ## What to do this week
 
