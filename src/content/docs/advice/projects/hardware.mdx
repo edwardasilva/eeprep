@@ -67,6 +67,8 @@ The battery monitor and the equalizer are two more builds written the same way. 
 
 <BuckRippleFigure />
 
+When you lay out a buck converter, place the input capacitor right next to the two switches so the hot loop stays small. [Analog Devices advises keeping this loop, which runs through the input capacitor and both switches, at a minimum circumference, because its parasitic inductance generates high voltage ringing and spikes](https://www.analog.com/media/en/technical-documentation/app-notes/an-136.pdf). Keep a solid ground plane close under the hot loop. [Analog Devices calls a solid plane close to the hot loop one of the most effective ways to reduce EMI](https://www.analog.com/media/en/technical-documentation/app-notes/an-139.pdf).
+
 ## Starting on a student budget
 
 Parts and bench gear cost real money, and that stops many students before they start. Use the free tools and shared equipment below before you buy anything.

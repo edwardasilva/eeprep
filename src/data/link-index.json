@@ -1095,6 +1095,20 @@
     "pages": ["advice/projects/hardware"]
   },
   {
+    "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-136.pdf",
+    "title": "Analog Devices: PCB layout considerations for non-isolated switching power supplies",
+    "category": "Tools and project resources",
+    "summary": "Analog Devices application note on laying out the hot loop of a buck converter to limit ringing and spikes.",
+    "pages": ["advice/projects/hardware"]
+  },
+  {
+    "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-139.pdf",
+    "title": "Analog Devices: Power supply layout and EMI",
+    "category": "Tools and project resources",
+    "summary": "Analog Devices application note on the buck converter hot loop and a solid plane close to it.",
+    "pages": ["advice/projects/hardware"]
+  },
+  {
     "url": "https://www.ashbyhq.com/talent-trends-report/reports/referrals",
     "title": "Ashby: Are referred candidates more likely to get hired?",
     "category": "Job search and referrals",
