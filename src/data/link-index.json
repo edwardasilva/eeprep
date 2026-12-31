@@ -1129,13 +1129,6 @@
     "pages": ["advice/resume/quick-setup"]
   },
   {
-    "url": "https://www.bluecanyontech.com/",
-    "title": "Blue Canyon Technologies",
-    "category": "Job search and referrals",
-    "summary": "Company site for a small-satellite and spacecraft component maker.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4716087006",
     "title": "Astranis: Software defined radio hardware intern",
     "category": "Job search and referrals",
@@ -2040,17 +2033,14 @@
     "title": "r/ECE: Internships without much experience",
     "category": "Job search stories from students",
     "summary": "Thread on how students with little experience get internships right now.",
-    "pages": [
-      "advice/getting-hired/first-internship",
-      "advice/projects/hardware"
-    ]
+    "pages": ["advice/getting-hired/first-internship"]
   },
   {
     "url": "https://www.reddit.com/r/ECE/comments/1vt6jvy/19f_need_to_get_my_resume_politely_roasted_for/",
     "title": "r/ECE: Resume review for summer 2027 internships",
     "category": "Job search stories from students",
     "summary": "A student asks for resume feedback, and reviewers discuss kit projects.",
-    "pages": ["advice/projects", "advice/projects/hardware"]
+    "pages": ["advice/projects"]
   },
   {
     "url": "https://www.reddit.com/r/ElectricalEngineering/comments/1ub50g2/where_do_i_apply_now_with_constant_rejection_and/",
@@ -2138,20 +2128,6 @@
     "pages": ["advice/getting-hired/first-internship", "advice/projects"]
   },
   {
-    "url": "https://www.reddit.com/r/ElectricalEngineering/comments/1u0q7n5/undergraduate_research/",
-    "title": "r/ElectricalEngineering: Undergraduate research",
-    "category": "Job search stories from students",
-    "summary": "Thread on how EE students find and use undergraduate research positions.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
-    "url": "https://www.reddit.com/r/EngineeringStudents/comments/1qbbfra/internship_or_research/",
-    "title": "r/EngineeringStudents: Internship or research?",
-    "category": "Job search stories from students",
-    "summary": "Thread weighing an internship against an undergraduate research position.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
     "url": "https://www.reddit.com/r/EngineeringStudents/comments/1v5lag3/no_internship_am_i_cooked/",
     "title": "r/EngineeringStudents: No internship",
     "category": "Job search stories from students",
@@ -2194,20 +2170,6 @@
     "pages": ["advice/projects/hardware"]
   },
   {
-    "url": "https://x.com/blind_via/status/2061016080370573758",
-    "title": "X: @blind_via on Altium student licenses",
-    "category": "Job search stories from students",
-    "summary": "A post telling engineering students they can request a free Altium license.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
-    "url": "https://x.com/CodeWithOnari/status/2006474598318252292",
-    "title": "X: @CodeWithOnari on hardware costs",
-    "category": "Job search stories from students",
-    "summary": "An EE student says parts cost keeps them from building hardware.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
     "url": "https://x.com/ElectronJacob/status/2098924357359677471",
     "title": "X: @ElectronJacob on silicon carbide inverters",
     "category": "Job search stories from students",
@@ -2240,7 +2202,7 @@
     "title": "X: @karanbhilatiya on hardware's opportunity cost",
     "category": "Job search stories from students",
     "summary": "A post arguing hardware is harder to learn and slower than software.",
-    "pages": ["advice/projects", "advice/projects/hardware"]
+    "pages": ["advice/projects"]
   },
   {
     "url": "https://x.com/OnosSpeaks/status/2001938854585270650",
@@ -2257,10 +2219,7 @@
     "title": "X: @princess_yfe on hardware on a budget",
     "category": "Job search stories from students",
     "summary": "Student-budget hardware tips using free tools and lab gear.",
-    "pages": [
-      "advice/getting-hired/first-internship",
-      "advice/projects/hardware"
-    ]
+    "pages": ["advice/getting-hired/first-internship"]
   },
   {
     "url": "https://x.com/PythonHub/status/2093477553554006095",
@@ -2294,13 +2253,6 @@
     "pages": ["advice/getting-hired/first-internship"]
   },
   {
-    "url": "https://x.com/tech_withrobin/status/2094768485448536101",
-    "title": "X: @tech_withrobin on 1,285 engineering postings",
-    "category": "Job search stories from students",
-    "summary": "A digest summarizing 1,285 engineering job postings read in a single day.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
     "url": "https://x.com/techwithvivian/status/1991690947277840422",
     "title": "X: @techwithvivian on hardware interview resources",
     "category": "Job search stories from students",
@@ -2319,10 +2271,7 @@
     "title": "X: @thezachpendley on entry-level requirements",
     "category": "Job search stories from students",
     "summary": "An engineer describes \"entry-level\" postings that ask for years of experience.",
-    "pages": [
-      "advice/getting-hired/first-full-time-role",
-      "advice/projects/hardware"
-    ]
+    "pages": ["advice/getting-hired/first-full-time-role"]
   },
   {
     "url": "https://x.com/TyskiDziku/status/2063929723323834812",
