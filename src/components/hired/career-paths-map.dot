@@ -1,0 +1,76 @@
+// Source for src/components/hired/CareerPathsMapFigure.astro
+// Compile with Graphviz dot to SVG (e.g. dot -Tsvg career-paths-map.dot)
+digraph CareerPaths {
+	rankdir=TB;
+	compound=true;
+	nodesep=0.20;
+	ranksep=0.35;
+	pad=0.12;
+	bgcolor="transparent";
+
+	graph [
+		fontname="Source Serif 4, Georgia, serif",
+		fontsize=15,
+		fontcolor="#1f2328",
+		color="#8c959f",
+		style="rounded,dashed",
+		penwidth=1.2,
+		margin=0.15
+	];
+	node [
+		shape=box,
+		style="rounded,filled",
+		fontname="Source Serif 4, Georgia, serif",
+		fontsize=14,
+		fontcolor="#1f2328",
+		fillcolor="#f3f4f6",
+		color="#6e7781",
+		penwidth=1.2,
+		margin="0.16,0.10",
+		width=2.1,
+		height=0.52
+	];
+	edge [
+		color="#6e7781",
+		penwidth=1.2,
+		arrowsize=0.75
+	];
+
+	subgraph cluster_system {
+		label="1. System and board";
+		labeljust="l";
+		power [label="Power"];
+		board [label="Board-level\nhardware design"];
+		testval [label="Test, validation, and\nproduct engineering"];
+		apps [label="Applications\nengineering"];
+		power -> testval [style=invis];
+		board -> apps [style=invis];
+	}
+
+	subgraph cluster_embedded {
+		label="2. Embedded and controls";
+		labeljust="l";
+		embedded [label="Embedded and\nfirmware"];
+		controls [label="Controls"];
+	}
+
+	subgraph cluster_analog {
+		label="3. Analog and RF";
+		labeljust="l";
+		analog [label="Analog and\nmixed-signal"];
+		rf [label="RF and\ncommunications"];
+	}
+
+	subgraph cluster_silicon {
+		label="4. Digital and silicon";
+		labeljust="l";
+		digital [label="Digital design\nand FPGA"];
+		dv [label="Design\nverification"];
+		process [label="Semiconductor\nprocess and yield"];
+		digital -> process [style=invis];
+	}
+
+	testval -> embedded [ltail=cluster_system, lhead=cluster_embedded];
+	embedded -> analog [ltail=cluster_embedded, lhead=cluster_analog];
+	analog -> digital [ltail=cluster_analog, lhead=cluster_silicon];
+}
