@@ -36,8 +36,9 @@ for (const file of figureFiles) {
 	]) {
 		if (pattern.test(text)) problems.push(`${rel}: ${why}`);
 	}
-	// Figure numbers come from a CSS counter in theme.css, so each page counts
-	// 1, 2, 3 in page order. A typed number, or an id like fig-4-1, would bring
+	// Figure numbers are filled in at build time by MarkdownContent.astro from
+	// src/lib/figure-numbers.ts, so each figure keeps one site-wide number.
+	// A typed number, or an id like fig-4-1, would bring
 	// back chapter-style numbering and break when a page is reordered.
 	if (/class="eep-fignum">\s*[^<\s]/.test(text)) {
 		problems.push(`${rel}: types a figure number, leave .eep-fignum empty`);

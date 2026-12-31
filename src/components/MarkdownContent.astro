@@ -1,0 +1,21 @@
+---
+// Fills each figure's .eep-fignum span with its site-wide "Figure N" text at
+// build time from src/lib/figure-numbers.ts, instead of a CSS counter. That
+// keeps page captions in lockstep with /sitemap/contents/, avoids WebKit's
+// counter isolation bug on container queries, and puts the figure number into
+// real DOM text for reader mode and copy-paste.
+import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+import { figureStarts } from '../lib/figure-numbers';
+
+const route = Astro.locals.starlightRoute;
+const start = (await figureStarts(route.sidebar)).get(Astro.url.pathname) ?? 0;
+let count = start;
+const html = (await Astro.slots.render('default')).replace(
+	/<span\b([^>]*\bclass="[^"]*\beep-fignum\b[^"]*"[^>]*)><\/span>/g,
+	(_match, attrs) => `<span${attrs}>Figure ${++count}</span>`,
+);
+---
+
+<Default>
+	<Fragment set:html={html} />
+</Default>
