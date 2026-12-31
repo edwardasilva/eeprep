@@ -8,6 +8,7 @@ head:
 ---
 
 import HardwareProofFigure from '../../../../components/projects/HardwareProofFigure.astro';
+import BuckRippleFigure from '../../../../components/projects/BuckRippleFigure.astro';
 
 You can show hardware experience before your first internship through bench skills, your own builds, and a campus team. Skip copied starter kits and show real engineering depth instead. The [[Career paths|career paths page]] covers eleven paths, including embedded, power, verification, and test, and gives titles, projects, and employers for each.
 
@@ -63,6 +64,10 @@ The battery monitor and the equalizer are two more builds written the same way. 
   - Processed [X] kHz stereo audio at [Y] ms latency by pipelining [Z] [W]-tap FIR filters in Verilog
   - Matched the MATLAB response within [X] dB from [Y] Hz to [Z] kHz by testing coefficients in Vivado
   - Cut LUT use [X]% by time-sharing 1 multiplier per filter across all [Y] taps
+
+<BuckRippleFigure />
+
+When you lay out a buck converter, place the input capacitor right next to the two switches so the hot loop stays small. [Analog Devices advises keeping this loop, which runs through the input capacitor and both switches, at a minimum circumference, because its parasitic inductance generates high voltage ringing and spikes](https://www.analog.com/media/en/technical-documentation/app-notes/an-136.pdf). Keep a solid ground plane close under the hot loop. [Analog Devices calls a solid plane close to the hot loop one of the most effective ways to reduce EMI](https://www.analog.com/media/en/technical-documentation/app-notes/an-139.pdf).
 
 ## Starting on a student budget
 
