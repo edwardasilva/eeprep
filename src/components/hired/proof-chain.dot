@@ -1,0 +1,61 @@
+// Source for src/components/hired/ProofChainFigure.astro
+// Compile with Graphviz dot to SVG (e.g. dot -Tsvg proof-chain.dot)
+digraph ProofChain {
+	rankdir=TB;
+	compound=true;
+	nodesep=0.22;
+	ranksep=0.45;
+	pad=0.12;
+	bgcolor="transparent";
+
+	graph [
+		fontname="Source Serif 4, Georgia, serif",
+		fontsize=15,
+		fontcolor="#1f2328",
+		color="#8c959f",
+		style="rounded,dashed",
+		penwidth=1.2,
+		margin=0.15
+	];
+	node [
+		shape=box,
+		style="rounded,filled",
+		fontname="Source Serif 4, Georgia, serif",
+		fontsize=14,
+		fontcolor="#1f2328",
+		fillcolor="#f3f4f6",
+		color="#6e7781",
+		penwidth=1.2,
+		margin="0.22,0.12",
+		height=0.52
+	];
+	edge [
+		color="#6e7781",
+		penwidth=1.2,
+		arrowsize=0.75
+	];
+
+	subgraph cluster_artifacts {
+		label="Student project artifacts";
+		labeljust="l";
+		scope [label="Written scope"];
+		bom [label="Priced BOM"];
+		status [label="Weekly status note"];
+	}
+
+	subgraph cluster_proofs {
+		label="Employer-facing proof";
+		labeljust="l";
+		labelloc="b";
+		resume [label="Measured\nresume bullet"];
+		star [label="STAR interview\nstory"];
+		email [label="Short action-\noriented email"];
+	}
+
+	scope -> resume;
+	bom -> resume;
+	scope -> star;
+	status -> star;
+	status -> email;
+	bom -> email;
+}
