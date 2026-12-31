@@ -131,7 +131,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           # Keep in step with wrangler in package.json, which the CI dry run uses.
-          wranglerVersion: 4.158.0
+          wranglerVersion: 4.167.0
           command: deploy --env="${{ needs.build.outputs.wrangler-env }}"
       # Dev site: the "dev" branch of the eeprep Pages project. Pages treats main as
       # production, so any other branch is a preview, and "dev" gets the stable
@@ -142,7 +142,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          wranglerVersion: 4.158.0
+          wranglerVersion: 4.167.0
           command: pages deploy dist --project-name=eeprep --branch=dev --commit-hash=${{ github.sha }}
 
   release:
