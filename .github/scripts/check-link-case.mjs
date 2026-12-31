@@ -38,6 +38,7 @@ const names = [
 	'Alex',
 	'Altium',
 	'Ansys',
+	'Arduino',
 	'Ashby',
 	'Ask a Manager',
 	'Berkeley',
