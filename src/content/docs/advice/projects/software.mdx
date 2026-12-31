@@ -11,6 +11,14 @@ import LabScriptFigure from '../../../../components/projects/LabScriptFigure.ast
 
 Write software that touches hardware. For an EECS student, that means firmware on a microcontroller, Python that runs a lab instrument, or a testbench for an FPGA (field-programmable gate array) design. Put each project on GitHub with a README, and put a number in each resume line wherever you measured one. Most of this work needs only a computer and a dev board.
 
+## TLDR;
+
+- Start embedded firmware bare metal with a timer, an ADC, and an interrupt, then add FreeRTOS and follow a coding standard.
+- Automate bench tests with Python, PyVISA, and pytest so any part out of spec fails the run.
+- For an FPGA build, show how you verified the design with a testbench in cocotb, Verilator, or EDA Playground.
+- Put each project on GitHub with a README, a photo or scope capture, measured results, and what broke, then pin up to six repositories.
+- Write each resume bullet with the action, the tool, and a measured result near the front, and be ready to explain every line.
+
 ## Why write software that touches hardware
 
 EE employers hire for software. [Texas Instruments (TI) lists software engineer among its new-grad engineering roles](https://careers.ti.com/en/sites/CX/pages/students-new-grads), with work in embedded programming. [A TI posting for a new-grad software engineer](https://career.clemson.edu/jobs/texas-instruments-ti-career-accelerator-program-software-engineer/) accepts a degree in electrical engineering or in electrical and computer engineering, and it prefers C, C++, and assembly.
@@ -23,7 +31,7 @@ Firmware is the code that runs on a microcontroller. Start bare metal, with no o
 
 Once bare metal works, add a real-time operating system. [FreeRTOS is a free kernel for microcontrollers, under the open-source MIT License](https://www.freertos.org/).
 
-Follow a coding standard. [Barr Group offers its Embedded C Coding Standard as a free download](https://barrgroup.com/free-downloads), and the standard sets rules for data types, functions, macros, and variables to keep bugs out of firmware.
+Follow a coding standard. [Barr Group publishes its Embedded C Coding Standard as a free download](https://barrgroup.com/free-downloads), and the standard sets rules for data types, functions, macros, and variables to keep bugs out of firmware.
 
 If you have no board yet, the [[Hardware#Starting on a student budget|section on starting on a student budget]] on the hardware page lists a free browser simulator for Arduino, ESP32, and STM32. Interviewers ask about `volatile` and interrupts, and the [[How to interview#Fundamentals from the ground up|fundamentals from the ground up]] section on the how to interview page lists what to know.
 
