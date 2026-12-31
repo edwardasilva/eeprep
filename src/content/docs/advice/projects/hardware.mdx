@@ -25,6 +25,19 @@ You can show hardware experience before your first internship through bench skil
 
 A tool on a resume counts only next to work you did with it. [Students get called out for not knowing how to use an oscilloscope or a function generator](https://x.com/OnosSpeaks/status/2001938854585270650). Practice on the lab scope and function generator until you can run both without help. That means you can set a signal on the generator, trigger on it, read its frequency and amplitude on the scope, and save a scope capture. Then say so at a career fair.
 
+### Checking the timing of a blinking LED
+
+Swapping the on and off times of a blinking LED leaves its frequency unchanged. To try this in Wokwi, open [Arduino's Blink example](https://docs.arduino.cc/built-in-examples/basics/Blink/).
+
+1. Set the delay after turning the LED on to 2,000 ms.
+2. Set the delay after turning the LED off to 500 ms.
+3. Swap the two delays.
+4. Calculate the frequency before and after the swap.
+
+Both versions repeat every 2,500 ms, or at 0.4 Hz. A test of frequency alone misses the swap. [Arduino defines pulse width as the time a signal stays on](https://docs.arduino.cc/learn/microcontrollers/analog-output/). Here, the pulse width drops from 2,000 ms to 500 ms after the swap.
+
+Measure both the pulse width and the period (the time of one full cycle). Measuring only the pulse width misses a change to the off time. For your own recording, follow [Wokwi's guide to its logic analyzer](https://docs.wokwi.com/guides/logic-analyzer).
+
 ## Hardware builds that count
 
 Aim the build at the hardware the company makes. [Astranis is hiring a summer 2027 intern](https://x.com/ApplyBoltApp/status/2104728614407164037) to design, build, and lab-test the software-defined radio hardware in its satellites. The posting asks for electrical engineering (EE) students who have designed and built a printed circuit board (PCB) from scratch. The role is on-site in San Francisco and pays \$29 an hour. [Astranis's own careers board lists a winter 2027 internship in software-defined radio hardware](https://job-boards.greenhouse.io/astranis/jobs/4716087006) at the same \$29 an hour in San Francisco. That posting asks for a demonstrated ability to design, build, and test PCB assemblies from scratch.

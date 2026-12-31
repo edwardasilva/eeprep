@@ -1074,6 +1074,27 @@
     "pages": ["advice/getting-hired/non-technical"]
   },
   {
+    "url": "https://docs.arduino.cc/built-in-examples/basics/Blink/",
+    "title": "Arduino: Blink",
+    "category": "Tools and project resources",
+    "summary": "Basic Arduino example that turns an LED on and off with delay().",
+    "pages": ["advice/projects/hardware"]
+  },
+  {
+    "url": "https://docs.arduino.cc/learn/microcontrollers/analog-output/",
+    "title": "Arduino: Basics of PWM",
+    "category": "Tools and project resources",
+    "summary": "Explains pulse width, period, frequency, and duty cycle for a repeating on and off signal.",
+    "pages": ["advice/projects/hardware"]
+  },
+  {
+    "url": "https://docs.wokwi.com/guides/logic-analyzer",
+    "title": "Wokwi: Logic Analyzer Guide",
+    "category": "Tools and project resources",
+    "summary": "How to add a logic analyzer in Wokwi, record digital signals, and view the saved recording.",
+    "pages": ["advice/projects/hardware"]
+  },
+  {
     "url": "https://www.ashbyhq.com/talent-trends-report/reports/referrals",
     "title": "Ashby: Are referred candidates more likely to get hired?",
     "category": "Job search and referrals",
