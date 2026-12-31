@@ -2062,8 +2062,7 @@
     "summary": "A student sees many summer 2027 internship posts but few new-grad roles.",
     "pages": [
       "advice/getting-hired/first-full-time-role",
-      "advice/getting-hired/first-internship",
-      "advice/getting-hired/job-market"
+      "advice/getting-hired/first-internship"
     ]
   },
   {
@@ -3197,6 +3196,13 @@
     "category": "Pay and career data",
     "summary": "The primary beneficiary test for whether an intern at a for-profit company must be paid.",
     "pages": ["advice/getting-hired/startups"]
+  },
+  {
+    "url": "https://joinhandshake.com/research/economic-research/class-of-2026-ai-outlook/",
+    "title": "Handshake: Class of 2026 Graduation Report",
+    "category": "Pay and career data",
+    "summary": "Handshake report on Class of 2026 job postings, senior pessimism, and AI adoption.",
+    "pages": ["advice/getting-hired/job-market"]
   },
   {
     "url": "https://students.ieee.org/",
