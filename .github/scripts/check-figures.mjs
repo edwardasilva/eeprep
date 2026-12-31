@@ -43,6 +43,11 @@ for (const file of figureFiles) {
 	if (/class="eep-fignum">\s*[^<\s]/.test(text)) {
 		problems.push(`${rel}: types a figure number, leave .eep-fignum empty`);
 	}
+	if (/\bid="fig-\d+-\d+"/.test(text)) {
+		problems.push(
+			`${rel}: uses a chapter-style fig-N-M id, use a descriptive slug`,
+		);
+	}
 	// A drawing hidden as a whole needs a spoken description beside it. A pin
 	// or an icon hidden on its own sits inside real text and needs nothing.
 	const hidesDrawing =
