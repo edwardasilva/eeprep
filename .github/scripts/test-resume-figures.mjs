@@ -1,4 +1,4 @@
-// Verifies that no pin or callout text inside #fig-finished-page or #fig-12-1
+// Verifies that no pin or callout text inside ExamplePage or DraftFigure
 // clips or overlaps its callout or figure border at 1280px and 390px in light
 // and dark mode. Run `npm run build` first.
 import { spawn } from 'node:child_process';
@@ -41,8 +41,8 @@ try {
 
 	const errors = [];
 	const cases = [
-		{ url: '/advice/resume/', figId: 'fig-finished-page' },
-		{ url: '/advice/resume/walkthrough/', figId: 'fig-12-1' },
+		{ url: '/advice/resume/', selector: 'figure.eep-example' },
+		{ url: '/advice/resume/walkthrough/', selector: 'figure.eep-draft' },
 	];
 
 	for (const width of [1280, 390]) {
@@ -59,10 +59,11 @@ try {
 			for (const c of cases) {
 				await page.goto(baseUrl + c.url, { waitUntil: 'load' });
 				await page.evaluate(() => document.fonts.ready);
-				const found = await page.evaluate((figId) => {
+				const found = await page.evaluate((selector) => {
 					const problems = [];
-					const fig = document.getElementById(figId);
-					if (!fig) return [`Missing #${figId}`];
+					const fig = document.querySelector(selector);
+					if (!fig) return [`Missing ${selector}`];
+					const figId = fig.id || selector;
 					const figRect = fig.getBoundingClientRect();
 
 					// Every pin must stay inside the figure card.
@@ -103,7 +104,7 @@ try {
 					}
 
 					return problems;
-				}, c.figId);
+				}, c.selector);
 
 				for (const msg of found) {
 					errors.push(`@${width}px ${theme}: ${msg}`);
