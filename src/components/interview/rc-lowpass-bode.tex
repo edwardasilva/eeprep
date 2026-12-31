@@ -1,6 +1,6 @@
 \documentclass[border=6pt]{standalone}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\usepackage{tgtermes}
 \usepackage{amsmath}
 \usepackage{xcolor}
 \usepackage[american]{circuitikz}
@@ -10,21 +10,27 @@
 \definecolor{eepmute}{HTML}{6E7781}
 \definecolor{eeprule}{HTML}{8C959F}
 \begin{document}
-\begin{tikzpicture}[font=\sffamily\small, color=eepink]
-  % Left: RC low-pass filter schematic
+\begin{tikzpicture}[font=\small, color=eepink]
+  % Left: RC low-pass filter with common ground return wired to Vin and Vout
   \begin{scope}[xshift=0cm, yshift=1.8cm]
-    \node[anchor=west, font=\sffamily\bfseries\small] at (0, 3.0) {First-order RC low-pass};
-    \draw (0.3, 2.2) node[left]{$V_{\mathrm{in}}$}
-          to[R, l=$R$, o-*] (3.0, 2.2) coordinate (out)
-          to[short, -o] (4.0, 2.2) node[right]{$V_{\mathrm{out}}$};
-    \draw (out) to[C, l=$C$, *-*] (3.0, 0.3) node[ground]{};
-    \draw (0.3, 0.3) node[ground]{};
-    \node[anchor=west, font=\sffamily\scriptsize, color=eepmute] at (0.0, -0.6)
+    \node[anchor=west, font=\bfseries\small] at (0, 3.0) {First-order RC low-pass};
+    \draw (0.5, 2.2) to[R, l=$R$, o-*] (3.1, 2.2) coordinate (out)
+          to[short, -o] (4.1, 2.2);
+    \draw (out) to[C, l=$C$, *-*] (3.1, 0.4) coordinate (gnd);
+    \draw (0.5, 0.4) to[short, o-*] (gnd) to[short, -o] (4.1, 0.4);
+    \draw (gnd) node[ground]{};
+    \node[anchor=east, font=\scriptsize] at (0.42, 2.2) {$+$};
+    \node[anchor=east, font=\scriptsize] at (0.42, 0.4) {$-$};
+    \node[anchor=east] at (0.35, 1.3) {$V_{\mathrm{in}}$};
+    \node[anchor=west, font=\scriptsize] at (4.18, 2.2) {$+$};
+    \node[anchor=west, font=\scriptsize] at (4.18, 0.4) {$-$};
+    \node[anchor=west] at (4.25, 1.3) {$V_{\mathrm{out}}$};
+    \node[anchor=west, font=\scriptsize, color=eepmute] at (0.0, -0.65)
       {$H(j\omega) = \dfrac{1}{1 + j(f/f_c)},\quad f_c = \dfrac{1}{2\pi R C}$};
   \end{scope}
 
   % Top right: Bode magnitude plot
-  \begin{scope}[xshift=6.5cm, yshift=3.25cm]
+  \begin{scope}[xshift=6.8cm, yshift=3.25cm]
     \begin{semilogxaxis}[
       width=6.8cm,
       height=3.3cm,
@@ -38,20 +44,20 @@
       major grid style={color=eeprule, dashed, line width=0.4pt},
       axis line style={color=eepmute},
       tick style={color=eepmute},
-      label style={font=\sffamily\scriptsize, color=eepink},
-      tick label style={font=\sffamily\scriptsize, color=eepink},
+      label style={font=\scriptsize, color=eepink},
+      tick label style={font=\scriptsize, color=eepink},
     ]
       \addplot[color=eepink, line width=1.1pt, samples=160, domain=0.05:50]
         {-10*log10(1 + x^2)};
       \draw[color=eepmute, dotted, line width=0.8pt] (axis cs:1,-38) -- (axis cs:1,-3) -- (axis cs:0.05,-3);
       \addplot[only marks, mark=*, mark size=1.8pt, color=eepink] coordinates {(1,-3)};
-      \node[anchor=south west, font=\sffamily\scriptsize] at (axis cs:1.25,-2.5) {$-3\,\mathrm{dB}$ at $f_c$};
-      \node[anchor=north east, font=\sffamily\scriptsize, color=eepmute] at (axis cs:10,-22) {$-20\,\mathrm{dB/dec}$};
+      \node[anchor=south west, font=\scriptsize] at (axis cs:1.25,-2.5) {$-3\,\mathrm{dB}$ at $f_c$};
+      \node[anchor=north east, font=\scriptsize, color=eepmute] at (axis cs:10,-22) {$-20\,\mathrm{dB/dec}$};
     \end{semilogxaxis}
   \end{scope}
 
   % Bottom right: Bode phase plot
-  \begin{scope}[xshift=6.5cm, yshift=0cm]
+  \begin{scope}[xshift=6.8cm, yshift=0cm]
     \begin{semilogxaxis}[
       width=6.8cm,
       height=3.0cm,
@@ -66,14 +72,14 @@
       major grid style={color=eeprule, dashed, line width=0.4pt},
       axis line style={color=eepmute},
       tick style={color=eepmute},
-      label style={font=\sffamily\scriptsize, color=eepink},
-      tick label style={font=\sffamily\scriptsize, color=eepink},
+      label style={font=\scriptsize, color=eepink},
+      tick label style={font=\scriptsize, color=eepink},
     ]
       \addplot[color=eepink, line width=1.1pt, samples=160, domain=0.05:50]
         {-atan(x)};
       \draw[color=eepmute, dotted, line width=0.8pt] (axis cs:1,-98) -- (axis cs:1,-45) -- (axis cs:0.05,-45);
       \addplot[only marks, mark=*, mark size=1.8pt, color=eepink] coordinates {(1,-45)};
-      \node[anchor=south west, font=\sffamily\scriptsize] at (axis cs:1.25,-43) {$-45^\circ$ at $f_c$};
+      \node[anchor=south west, font=\scriptsize] at (axis cs:1.25,-43) {$-45^\circ$ at $f_c$};
     \end{semilogxaxis}
   \end{scope}
 \end{tikzpicture}

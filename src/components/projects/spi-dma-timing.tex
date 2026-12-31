@@ -1,6 +1,6 @@
 \documentclass[border=6pt]{standalone}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\usepackage{tgtermes}
 \usepackage{xcolor}
 \usepackage{tikz}
 \definecolor{eepink}{HTML}{1F2328}
@@ -8,52 +8,47 @@
 \definecolor{eeprule}{HTML}{8C959F}
 \definecolor{eeptint}{HTML}{F3F4F6}
 \begin{document}
-\begin{tikzpicture}[font=\sffamily\small, color=eepink, >=stealth]
-  % Time grid
+\begin{tikzpicture}[font=\small, color=eepink, >=stealth]
   \foreach \x/\t in {2.2/0, 4.2/1, 6.2/2, 8.2/3, 10.2/4} {
     \draw[color=eeprule, dashed, line width=0.45pt] (\x, 0.2) -- (\x, 5.15);
-    \node[anchor=north, font=\sffamily\scriptsize, color=eepmute] at (\x, 0.15) {$t_{\t}$};
+    \node[anchor=north, font=\scriptsize, color=eepmute] at (\x, 0.15) {$t_{\t}$};
   }
-  \node[anchor=north, font=\sffamily\scriptsize, color=eepmute] at (6.2, -0.35) {Sample period (tick)};
+  \node[anchor=north, font=\scriptsize, color=eepmute] at (6.2, -0.35) {Sample period (tick)};
 
-  % Section 1: Blocking UART writes
-  \node[anchor=west, font=\sffamily\bfseries\small] at (0, 5.0) {A. Blocking UART write (CPU stalls, sample missed)};
+  \node[anchor=west, font=\bfseries\small] at (0, 5.0) {A. Blocking UART write (CPU stalls, sample missed)};
 
-  \node[anchor=east, font=\sffamily\scriptsize] at (2.0, 4.35) {ADC trigger};
+  \node[anchor=east, font=\scriptsize] at (2.0, 4.35) {ADC trigger};
   \draw[color=eepmute] (2.2, 4.15) -- (11.2, 4.15);
   \foreach \x in {2.2, 4.2, 6.2, 8.2, 10.2} {
     \draw[line width=1.1pt] (\x, 4.15) -- (\x, 4.55) -- (\x+0.15, 4.55) -- (\x+0.15, 4.15);
   }
 
-  \node[anchor=east, font=\sffamily\scriptsize] at (2.0, 3.55) {CPU / SPI};
+  \node[anchor=east, font=\scriptsize] at (2.0, 3.55) {CPU / SPI};
   \draw[fill=eeptint, draw=eepink, line width=0.8pt] (2.2, 3.3) rectangle (3.0, 3.8);
-  \node[font=\sffamily\scriptsize] at (2.6, 3.55) {S0};
+  \node[font=\scriptsize] at (2.6, 3.55) {S0};
   \draw[fill=eeptint, draw=eepmute, dashed, line width=0.8pt] (3.0, 3.3) rectangle (6.6, 3.8);
-  \node[font=\sffamily\scriptsize, color=eepmute] at (4.8, 3.55) {UART TX busy (blocking)};
+  \node[font=\scriptsize, color=eepmute] at (4.8, 3.55) {UART TX busy (blocking)};
   \draw[fill=eeptint, draw=eepink, line width=0.8pt] (6.6, 3.3) rectangle (7.4, 3.8);
-  \node[font=\sffamily\scriptsize] at (7.0, 3.55) {S2};
+  \node[font=\scriptsize] at (7.0, 3.55) {S2};
   \draw[fill=eeptint, draw=eepmute, dashed, line width=0.8pt] (7.4, 3.3) rectangle (10.8, 3.8);
-  \node[font=\sffamily\scriptsize, color=eepmute] at (9.1, 3.55) {UART TX busy};
-  % Missed sample callout at t1
+  \node[font=\scriptsize, color=eepmute] at (9.1, 3.55) {UART TX busy};
   \draw[->, line width=0.8pt, color=eepink] (4.2, 4.12) -- (4.2, 3.84);
-  \node[anchor=south, font=\sffamily\scriptsize\bfseries] at (4.2, 4.58) {missed};
+  \node[anchor=south, font=\scriptsize\bfseries] at (4.2, 4.58) {missed};
 
-  % Divider
   \draw[color=eeprule, line width=0.6pt] (0, 2.85) -- (11.2, 2.85);
 
-  % Section 2: DMA-driven UART writes
-  \node[anchor=west, font=\sffamily\bfseries\small] at (0, 2.5) {B. UART via DMA (CPU returns, every sample captured)};
+  \node[anchor=west, font=\bfseries\small] at (0, 2.5) {B. UART via DMA (CPU returns, every sample captured)};
 
-  \node[anchor=east, font=\sffamily\scriptsize] at (2.0, 1.85) {CPU / SPI};
+  \node[anchor=east, font=\scriptsize] at (2.0, 1.85) {CPU / SPI};
   \foreach \x/\s in {2.2/S0, 4.2/S1, 6.2/S2, 8.2/S3, 10.2/S4} {
     \draw[fill=eeptint, draw=eepink, line width=0.8pt] (\x, 1.6) rectangle (\x+0.8, 2.1);
-    \node[font=\sffamily\scriptsize] at (\x+0.4, 1.85) {\s};
+    \node[font=\scriptsize] at (\x+0.4, 1.85) {\s};
   }
 
-  \node[anchor=east, font=\sffamily\scriptsize] at (2.0, 0.95) {UART DMA};
+  \node[anchor=east, font=\scriptsize] at (2.0, 0.95) {UART DMA};
   \foreach \x/\s in {3.0/TX0, 5.0/TX1, 7.0/TX2, 9.0/TX3} {
     \draw[fill=eeptint, draw=eepmute, line width=0.8pt] (\x, 0.7) rectangle (\x+1.6, 1.2);
-    \node[font=\sffamily\scriptsize, color=eepmute] at (\x+0.8, 0.95) {\s};
+    \node[font=\scriptsize, color=eepmute] at (\x+0.8, 0.95) {\s};
   }
 \end{tikzpicture}
 \end{document}

@@ -1,0 +1,56 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage{xcolor}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{eepink}{HTML}{1F2328}
+\definecolor{eepmute}{HTML}{6E7781}
+\definecolor{eeprule}{HTML}{8C959F}
+\begin{document}
+\begin{tikzpicture}[font=\small, color=eepink]
+  \begin{axis}[
+    width=7.4cm,
+    height=4.3cm,
+    title={\textbf{Output ripple vs.\ switching loop}},
+    title style={font=\small, at={(0.5,1.03)}},
+    xlabel={Time (switching periods)},
+    ylabel={$v_{\mathrm{out}} - V_{\mathrm{DC}}$ (a.u.)},
+    xmin=0, xmax=3,
+    ymin=-1.35, ymax=1.55,
+    xtick={0,1,2,3},
+    ytick={-1,0,1},
+    yticklabels={$-1$,$0$,$+1$},
+    grid=major,
+    major grid style={color=eeprule, dashed, line width=0.4pt},
+    axis line style={color=eepmute},
+    tick style={color=eepmute},
+    label style={font=\scriptsize, color=eepink},
+    tick label style={font=\scriptsize, color=eepink},
+    legend style={
+      at={(0.98,0.97)},
+      anchor=north east,
+      font=\scriptsize,
+      draw=eeprule,
+      fill=none,
+      inner sep=2pt
+    }
+  ]
+    % Wide loop: larger triangle ripple with damped switching spikes at edges
+    \addplot[color=eepmute, dashed, line width=0.95pt] coordinates {
+      (0.00,-0.55) (0.03, 0.35) (0.07,-0.82) (0.11,-0.32) (0.15,-0.35) (0.48, 0.55)
+      (0.50, 0.55) (0.53, 1.15) (0.57, 0.18) (0.61, 0.42) (0.65, 0.25) (0.98,-0.55)
+      (1.00,-0.55) (1.03, 0.35) (1.07,-0.82) (1.11,-0.32) (1.15,-0.35) (1.48, 0.55)
+      (1.50, 0.55) (1.53, 1.15) (1.57, 0.18) (1.61, 0.42) (1.65, 0.25) (1.98,-0.55)
+      (2.00,-0.55) (2.03, 0.35) (2.07,-0.82) (2.11,-0.32) (2.15,-0.35) (2.48, 0.55)
+      (2.50, 0.55) (2.53, 1.15) (2.57, 0.18) (2.61, 0.42) (2.65, 0.25) (3.00,-0.55)
+    };
+    \addlegendentry{Wide loop}
+    % Tight loop: smaller, clean piecewise-linear triangle ripple without spikes
+    \addplot[color=eepink, solid, line width=1.15pt] coordinates {
+      (0.0,-0.22) (0.5, 0.22) (1.0,-0.22) (1.5, 0.22) (2.0,-0.22) (2.5, 0.22) (3.0,-0.22)
+    };
+    \addlegendentry{Tight loop}
+  \end{axis}
+\end{tikzpicture}
+\end{document}
