@@ -358,19 +358,10 @@ figure.eep-fig figcaption,
 	line-height: var(--eep-lh-ui);
 	color: var(--eep-ink-2);
 }
-/* Figures are numbered through the whole site in sidebar order. Each page sets
-   its starting count in route-data.ts, so adding or moving a figure never needs
-   a manual fix. */
-.sl-markdown-content {
-	counter-reset: eep-fig;
-}
-figure.eep-fig {
-	counter-increment: eep-fig;
-}
-figure.eep-fig figcaption .eep-fignum::before,
-.home-cover-fignum::before {
-	content: 'Figure ' counter(eep-fig);
-}
+/* Figure numbers are rendered into .eep-fignum and .home-cover-fignum at
+   build time (see src/components/MarkdownContent.astro and
+   src/lib/figure-numbers.ts) so captions match /sitemap/contents/ and work in
+   Safari, reader mode, and copy-paste. */
 figure.eep-fig figcaption .eep-fignum,
 .home-cover-fignum {
 	font: 600 var(--eep-text-eyebrow)/var(--eep-lh-ui) var(--eep-font-serif);
@@ -424,6 +415,10 @@ figure.eep-fig {
 }
 
 /* ---------- 10. Code (Expressive Code styleOverrides cover the frame; these are fallbacks) ---------- */
+pre,
+pre.wrap {
+	font-family: var(--eep-font-mono);
+}
 .expressive-code .frame {
 	border-radius: var(--eep-radius);
 }

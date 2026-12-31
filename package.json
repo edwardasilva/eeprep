@@ -2,7 +2,7 @@
   "name": "eeprep",
   "private": true,
   "type": "module",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "license": "(MIT AND CC-BY-4.0)",
   "engines": {
     "node": ">=22.23.4 <23"
@@ -26,6 +26,8 @@
     "check:deploy": "wrangler deploy --dry-run --env=\"\"",
     "check:robots": "node .github/scripts/check-robots.mjs",
     "check:figures": "node .github/scripts/check-figures.mjs",
+    "test:figure-numbers": "node .github/scripts/test-figure-numbers.mjs",
+    "test:resume-figures": "node .github/scripts/test-resume-figures.mjs",
     "check:theme": "node .github/scripts/check-theme.mjs",
     "check:external-links": "node .github/scripts/check-external-links.mjs",
     "test:sidebar": "node .github/scripts/test-sidebar.mjs",

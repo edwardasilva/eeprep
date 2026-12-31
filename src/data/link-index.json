@@ -166,7 +166,7 @@
     "pages": ["advice/resume"]
   },
   {
-    "url": "https://texdoc.org/serve/pdftex-a.pdf/0",
+    "url": "https://mirrors.rit.edu/CTAN/systems/doc/pdftex/manual/pdftex-a.pdf",
     "title": "The pdfTeX user manual",
     "category": "Resume guides",
     "summary": "Reference manual for pdfTeX, the engine that turns LaTeX source into PDF.",
@@ -713,13 +713,6 @@
     "pages": ["advice/projects", "advice/projects/software"]
   },
   {
-    "url": "https://www.eplan.com/us-en/",
-    "title": "EPLAN",
-    "category": "Tools and project resources",
-    "summary": "Electrical design software for control panels and industrial wiring schematics.",
-    "pages": ["advice/getting-hired"]
-  },
-  {
     "url": "https://www.fsaeonline.com/",
     "title": "Formula SAE",
     "category": "Tools and project resources",
@@ -848,13 +841,6 @@
     "category": "Tools and project resources",
     "summary": "Python library for controlling lab instruments over GPIB, RS232, USB and Ethernet.",
     "pages": ["advice/projects/software"]
-  },
-  {
-    "url": "https://www.siemens.com/en-us/products/tia-portal/",
-    "title": "Siemens TIA Portal",
-    "category": "Tools and project resources",
-    "summary": "Siemens software for programming and configuring PLCs and industrial automation systems.",
-    "pages": ["advice/getting-hired"]
   },
   {
     "url": "https://www.solidworks.com/certifications",
@@ -1109,6 +1095,20 @@
     "pages": ["advice/projects/hardware"]
   },
   {
+    "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-136.pdf",
+    "title": "Analog Devices: PCB layout considerations for non-isolated switching power supplies",
+    "category": "Tools and project resources",
+    "summary": "Analog Devices application note on laying out the hot loop of a buck converter to limit ringing and spikes.",
+    "pages": ["advice/projects/hardware"]
+  },
+  {
+    "url": "https://www.analog.com/media/en/technical-documentation/app-notes/an-139.pdf",
+    "title": "Analog Devices: Power supply layout and EMI",
+    "category": "Tools and project resources",
+    "summary": "Analog Devices application note on the buck converter hot loop and a solid plane close to it.",
+    "pages": ["advice/projects/hardware"]
+  },
+  {
     "url": "https://www.ashbyhq.com/talent-trends-report/reports/referrals",
     "title": "Ashby: Are referred candidates more likely to get hired?",
     "category": "Job search and referrals",
@@ -1127,13 +1127,6 @@
     "category": "Job search and referrals",
     "summary": "Ashby 2026 data on applications per hire and recruiter workload.",
     "pages": ["advice/resume/quick-setup"]
-  },
-  {
-    "url": "https://www.bluecanyontech.com/",
-    "title": "Blue Canyon Technologies",
-    "category": "Job search and referrals",
-    "summary": "Company site for a small-satellite and spacecraft component maker.",
-    "pages": ["advice/projects/hardware"]
   },
   {
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4716087006",
@@ -1168,7 +1161,7 @@
     "title": "Handshake",
     "category": "Job search and referrals",
     "summary": "Job and internship platform that many universities use for student recruiting.",
-    "pages": ["advice/getting-hired", "help", "help/job-boards"]
+    "pages": ["help", "help/job-boards"]
   },
   {
     "url": "https://jobs.ieee.org/",
@@ -1196,7 +1189,7 @@
     "title": "Indeed",
     "category": "Job search and referrals",
     "summary": "General job search site for openings across employers and locations.",
-    "pages": ["advice/getting-hired", "help/job-boards"]
+    "pages": ["help/job-boards"]
   },
   {
     "url": "https://www.linkedin.com/help/linkedin/answer/a567083",
@@ -1512,13 +1505,6 @@
     "title": "Axios: Greenhouse on ghost jobs",
     "category": "Job search and referrals",
     "summary": "Greenhouse's own data: 18 to 22% of quarterly postings are ghost jobs.",
-    "pages": ["help/job-boards"]
-  },
-  {
-    "url": "https://allwork.space/2021/11/what-happened-to-entry-level-jobs-job-seekers-baffled-by-requirements/",
-    "title": "Allwork: What happened to entry-level jobs",
-    "category": "Job search and referrals",
-    "summary": "LinkedIn analysis, close to 4 million postings: 35% of entry-level roles asked for years of experience.",
     "pages": ["help/job-boards"]
   },
   {
@@ -1903,20 +1889,6 @@
     "pages": ["advice/getting-hired/startups"]
   },
   {
-    "url": "https://news.ycombinator.com/item?id=46685912",
-    "title": "Hacker News: Emailing the CEO of a small startup",
-    "category": "Job search and referrals",
-    "summary": "A commenter knew several people hired after emailing the CEO of a small startup.",
-    "pages": ["advice/getting-hired/startups"]
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=46686128",
-    "title": "Hacker News: A Series A CEO on cold emails",
-    "category": "Job search and referrals",
-    "summary": "A Series A CEO says they reply to cold emails that do not look like spam.",
-    "pages": ["advice/getting-hired/startups"]
-  },
-  {
     "url": "https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-cold-out-reach-to-hiring-managers-part-2",
     "title": "interviewing.io: Cold outreach to hiring managers",
     "category": "Job search and referrals",
@@ -2008,17 +1980,17 @@
     "pages": ["advice/getting-hired/startups"]
   },
   {
-    "url": "https://www.reddit.com/r/jobsearchhacks/comments/1w2u07n/",
-    "title": "r/jobsearchhacks: The outbound method that's landed 4 people jobs",
-    "category": "Job search and referrals",
-    "summary": "Commenters on how repeated outreach to hiring managers backfires.",
-    "pages": ["advice/getting-hired/startups"]
-  },
-  {
     "url": "https://www.welcometothejungle.com/en/articles/contacting-employees-at-your-potential-workplace",
     "title": "Welcome to the Jungle: Contacting employees at a company",
     "category": "Job search and referrals",
     "summary": "How many people at one company to contact, and when.",
+    "pages": ["advice/getting-hired/startups"]
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=46686128",
+    "title": "Hacker News: A Series A CEO on cold emails",
+    "category": "Job search and referrals",
+    "summary": "A Series A CEO says they reply to cold emails that do not look like spam.",
     "pages": ["advice/getting-hired/startups"]
   },
   {
@@ -2033,24 +2005,21 @@
     "title": "r/ECE: Graduating with zero internships",
     "category": "Job search stories from students",
     "summary": "A graduate with projects, no internships: about 500 applications, 2 interviews.",
-    "pages": ["advice/getting-hired", "advice/getting-hired/first-internship"]
+    "pages": ["advice/getting-hired/first-internship"]
   },
   {
     "url": "https://www.reddit.com/r/ECE/comments/1q4oypq/how_to_get_internships_in_college_without_much/",
     "title": "r/ECE: Internships without much experience",
     "category": "Job search stories from students",
     "summary": "Thread on how students with little experience get internships right now.",
-    "pages": [
-      "advice/getting-hired/first-internship",
-      "advice/projects/hardware"
-    ]
+    "pages": ["advice/getting-hired/first-internship"]
   },
   {
     "url": "https://www.reddit.com/r/ECE/comments/1vt6jvy/19f_need_to_get_my_resume_politely_roasted_for/",
     "title": "r/ECE: Resume review for summer 2027 internships",
     "category": "Job search stories from students",
     "summary": "A student asks for resume feedback, and reviewers discuss kit projects.",
-    "pages": ["advice/projects", "advice/projects/hardware"]
+    "pages": ["advice/projects"]
   },
   {
     "url": "https://www.reddit.com/r/ElectricalEngineering/comments/1ub50g2/where_do_i_apply_now_with_constant_rejection_and/",
@@ -2068,13 +2037,6 @@
     "category": "Job search stories from students",
     "summary": "Thread on graduating without internships or projects and how to recover.",
     "pages": ["advice/getting-hired/first-internship"]
-  },
-  {
-    "url": "https://www.reddit.com/r/ElectricalEngineering/comments/1oyd4a7/how_much_does_gpa_matter_when_applying_for/",
-    "title": "r/ElectricalEngineering: How much GPA matters",
-    "category": "Job search stories from students",
-    "summary": "Thread on how much GPA matters when applying for internships and jobs.",
-    "pages": ["advice/getting-hired"]
   },
   {
     "url": "https://www.reddit.com/r/ElectricalEngineering/comments/1puvlji/how_to_not_waste_my_undergrad_2nd_year_with_no/",
@@ -2107,8 +2069,7 @@
     "summary": "A student sees many summer 2027 internship posts but few new-grad roles.",
     "pages": [
       "advice/getting-hired/first-full-time-role",
-      "advice/getting-hired/first-internship",
-      "advice/getting-hired/job-market"
+      "advice/getting-hired/first-internship"
     ]
   },
   {
@@ -2119,8 +2080,7 @@
     "pages": [
       "advice/getting-hired/first-full-time-role",
       "advice/getting-hired/first-internship",
-      "advice/getting-hired/job-market",
-      "help/job-boards"
+      "advice/getting-hired/job-market"
     ]
   },
   {
@@ -2136,20 +2096,6 @@
     "category": "Job search stories from students",
     "summary": "Thread with project ideas that EE students can put on a resume.",
     "pages": ["advice/getting-hired/first-internship", "advice/projects"]
-  },
-  {
-    "url": "https://www.reddit.com/r/ElectricalEngineering/comments/1u0q7n5/undergraduate_research/",
-    "title": "r/ElectricalEngineering: Undergraduate research",
-    "category": "Job search stories from students",
-    "summary": "Thread on how EE students find and use undergraduate research positions.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
-    "url": "https://www.reddit.com/r/EngineeringStudents/comments/1qbbfra/internship_or_research/",
-    "title": "r/EngineeringStudents: Internship or research?",
-    "category": "Job search stories from students",
-    "summary": "Thread weighing an internship against an undergraduate research position.",
-    "pages": ["advice/projects/hardware"]
   },
   {
     "url": "https://www.reddit.com/r/EngineeringStudents/comments/1v5lag3/no_internship_am_i_cooked/",
@@ -2173,13 +2119,6 @@
     "pages": ["advice/getting-hired/first-internship"]
   },
   {
-    "url": "https://x.com/3184_farm_ridge/status/1986623534236406115",
-    "title": "X: @3184_farm_ridge on a junior's search",
-    "category": "Job search stories from students",
-    "summary": "A parent describes their junior EE student's internship search.",
-    "pages": ["advice/getting-hired"]
-  },
-  {
     "url": "https://x.com/ApplyBoltApp/status/2104728614407164037",
     "title": "X: @ApplyBoltApp on an Astranis internship",
     "category": "Job search stories from students",
@@ -2194,20 +2133,6 @@
     "pages": ["advice/projects/hardware"]
   },
   {
-    "url": "https://x.com/blind_via/status/2061016080370573758",
-    "title": "X: @blind_via on Altium student licenses",
-    "category": "Job search stories from students",
-    "summary": "A post telling engineering students they can request a free Altium license.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
-    "url": "https://x.com/CodeWithOnari/status/2006474598318252292",
-    "title": "X: @CodeWithOnari on hardware costs",
-    "category": "Job search stories from students",
-    "summary": "An EE student says parts cost keeps them from building hardware.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
     "url": "https://x.com/ElectronJacob/status/2098924357359677471",
     "title": "X: @ElectronJacob on silicon carbide inverters",
     "category": "Job search stories from students",
@@ -2215,32 +2140,11 @@
     "pages": ["advice/projects/hardware"]
   },
   {
-    "url": "https://x.com/gm16108/status/1989798011690783186",
-    "title": "X: @gm16108 on entry-level jobs",
-    "category": "Job search stories from students",
-    "summary": "An AI company parent describes the entry-level market and referring their child.",
-    "pages": ["advice/getting-hired"]
-  },
-  {
-    "url": "https://x.com/Gradient9/status/2017492024698732721",
-    "title": "X: @Gradient9 on a friend with no internship",
-    "category": "Job search stories from students",
-    "summary": "A student's EE friend at a more prestigious school has no internship.",
-    "pages": ["advice/getting-hired"]
-  },
-  {
-    "url": "https://x.com/HiddenCircuit/status/2030726124863467683",
-    "title": "X: @HiddenCircuit on 200 rejections",
-    "category": "Job search stories from students",
-    "summary": "An EE graduate describes 200-plus rejections and borrowing industrial software to learn.",
-    "pages": ["advice/getting-hired"]
-  },
-  {
     "url": "https://x.com/karanbhilatiya/status/2078038754368065816",
     "title": "X: @karanbhilatiya on hardware's opportunity cost",
     "category": "Job search stories from students",
     "summary": "A post arguing hardware is harder to learn and slower than software.",
-    "pages": ["advice/projects", "advice/projects/hardware"]
+    "pages": ["advice/projects"]
   },
   {
     "url": "https://x.com/OnosSpeaks/status/2001938854585270650",
@@ -2257,10 +2161,7 @@
     "title": "X: @princess_yfe on hardware on a budget",
     "category": "Job search stories from students",
     "summary": "Student-budget hardware tips using free tools and lab gear.",
-    "pages": [
-      "advice/getting-hired/first-internship",
-      "advice/projects/hardware"
-    ]
+    "pages": ["advice/getting-hired/first-internship"]
   },
   {
     "url": "https://x.com/PythonHub/status/2093477553554006095",
@@ -2294,13 +2195,6 @@
     "pages": ["advice/getting-hired/first-internship"]
   },
   {
-    "url": "https://x.com/tech_withrobin/status/2094768485448536101",
-    "title": "X: @tech_withrobin on 1,285 engineering postings",
-    "category": "Job search stories from students",
-    "summary": "A digest summarizing 1,285 engineering job postings read in a single day.",
-    "pages": ["advice/projects/hardware"]
-  },
-  {
     "url": "https://x.com/techwithvivian/status/1991690947277840422",
     "title": "X: @techwithvivian on hardware interview resources",
     "category": "Job search stories from students",
@@ -2319,10 +2213,7 @@
     "title": "X: @thezachpendley on entry-level requirements",
     "category": "Job search stories from students",
     "summary": "An engineer describes \"entry-level\" postings that ask for years of experience.",
-    "pages": [
-      "advice/getting-hired/first-full-time-role",
-      "advice/projects/hardware"
-    ]
+    "pages": ["advice/getting-hired/first-full-time-role"]
   },
   {
     "url": "https://x.com/TyskiDziku/status/2063929723323834812",
@@ -2346,34 +2237,6 @@
     "pages": ["advice/getting-hired/networking"]
   },
   {
-    "url": "https://www.reddit.com/r/EngineeringResumes/comments/1jlzly6/student_about_to_graduate_only_a_handful_of/",
-    "title": "r/EngineeringResumes: A handful of interviews after 100 applications",
-    "category": "Job search stories from students",
-    "summary": "An ECE senior with a few interviews after 100-plus applications.",
-    "pages": ["help/job-boards"]
-  },
-  {
-    "url": "https://www.reddit.com/r/EngineeringResumes/comments/1in6orx/student_upcoming_computer_engineering_grad/",
-    "title": "r/EngineeringResumes: 280 applications, one interview",
-    "category": "Job search stories from students",
-    "summary": "A computer engineering student with one interview from about 280 applications.",
-    "pages": ["help/job-boards"]
-  },
-  {
-    "url": "https://www.reddit.com/r/EngineeringResumes/comments/1jpre8s/student_upcoming_computer_engineering_grad_still/",
-    "title": "r/EngineeringResumes: 400 applications, still one interview",
-    "category": "Job search stories from students",
-    "summary": "The same student two months later, past 400 applications with one interview.",
-    "pages": ["help/job-boards"]
-  },
-  {
-    "url": "https://www.reddit.com/r/EngineeringStudents/comments/118cye1/fulltime_electrical_engineering_job_search/",
-    "title": "r/EngineeringStudents: A full-time EE job search in aerospace and defense",
-    "category": "Job search stories from students",
-    "summary": "An EE alumnus whose six recruiter contacts led to three offers.",
-    "pages": ["help/job-boards"]
-  },
-  {
     "url": "https://www.reddit.com/r/EngineeringResumes/comments/1r4c3rv/0_yoe_i_received_an_offer_recently_i_graduated/",
     "title": "r/EngineeringResumes: An EE graduate with no experience gets an offer",
     "category": "Job search stories from students",
@@ -2386,13 +2249,6 @@
     "category": "Job search stories from students",
     "summary": "Laid-off engineer's auto-apply run: 5,000 applications, 20 interviews, same as by hand.",
     "pages": ["advice/getting-hired"]
-  },
-  {
-    "url": "https://www.reddit.com/r/Semiconductors/comments/1wmyx6a/cold_email/",
-    "title": "r/Semiconductors: Cold email",
-    "category": "Job search stories from students",
-    "summary": "Semiconductor engineers tell a student to use alumni instead of cold email.",
-    "pages": ["advice/getting-hired/startups"]
   },
   {
     "url": "https://www.reddit.com/r/bangalorejob/comments/1xtc96l/i_got_4_job_offers_with_one_simple_method/",
@@ -2881,7 +2737,7 @@
     "title": "Handshake: Class of 2025 graduation trends",
     "category": "Pay and career data",
     "summary": "Spring 2025: Handshake postings down 15% in a year, applications per job up 30%.",
-    "pages": ["advice/getting-hired/job-market", "help/job-boards"]
+    "pages": ["advice/getting-hired/job-market"]
   },
   {
     "url": "https://www.benefitnews.com/articles/internship-hunt-starts-earlier-as-students-parents-stress-over-jobs",
@@ -3320,6 +3176,13 @@
     "pages": ["advice/getting-hired/startups"]
   },
   {
+    "url": "https://joinhandshake.com/research/economic-research/class-of-2026-ai-outlook/",
+    "title": "Handshake: Class of 2026 Graduation Report",
+    "category": "Pay and career data",
+    "summary": "Handshake report on Class of 2026 job postings, senior pessimism, and AI adoption.",
+    "pages": ["advice/getting-hired/job-market", "help/job-boards"]
+  },
+  {
     "url": "https://students.ieee.org/",
     "title": "IEEE Students",
     "category": "Communities",
@@ -3402,20 +3265,6 @@
     "category": "Communities",
     "summary": "A 25-year engineer on when IEEE membership stops paying off.",
     "pages": ["advice/forever-learning/societies"]
-  },
-  {
-    "url": "https://www.reddit.com/r/ECE/comments/1jrl68r/whats_the_common_phd_pay_bump/",
-    "title": "r/ECE: What's the common PhD pay bump?",
-    "category": "Communities",
-    "summary": "Working engineers on what a master's and a PhD add to pay.",
-    "pages": ["advice/forever-learning/graduate-study"]
-  },
-  {
-    "url": "https://www.reddit.com/r/ECE/comments/1ir9v2y/was_your_masters_degree_worth_it/",
-    "title": "r/ECE: Was your master's degree worth it?",
-    "category": "Communities",
-    "summary": "Engineers on whether the master's paid off, with the numbers they saw.",
-    "pages": ["advice/forever-learning/graduate-study"]
   },
   {
     "url": "https://www.reddit.com/r/rfelectronics/comments/1gjg088/phd_in_rf/",

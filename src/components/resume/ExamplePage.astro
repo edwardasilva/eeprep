@@ -183,11 +183,15 @@ const caption = externalLinks(
 		max-width: none;
 	}
 	.eep-example-head {
+		padding: 0.15rem 0.4rem;
 		text-align: center;
 	}
-	/* The contact line stays on one line whenever the sheet is wide enough
-	   for it. On phones the sheet is narrower, so it may wrap. */
-	@container (min-width: 36rem) {
+	.eep-example-contact {
+		overflow-wrap: break-word;
+	}
+	/* Keep the contact line on one line only when the sheet is wide enough
+	   that it fits inside callout 1 with room to spare. */
+	@container (min-width: 52rem) {
 		.eep-example-contact {
 			white-space: nowrap;
 		}
@@ -205,6 +209,12 @@ const caption = externalLinks(
 	}
 	:global(.sl-markdown-content) .eep-example-mark > p.eep-example-sec {
 		margin-top: 0.15rem;
+	}
+	:global(.sl-markdown-content) .eep-example-row {
+		margin-top: 0.1rem;
+	}
+	:global(.sl-markdown-content) ul + .eep-example-row {
+		margin-top: 0.45rem;
 	}
 	.eep-example-row {
 		display: flex;
@@ -302,6 +312,10 @@ const caption = externalLinks(
 	@container (max-width: 28rem) {
 		.eep-example-sheet {
 			margin-inline: calc(0.75rem - var(--eep-fig-pad, 2.25rem));
+			padding-right: 2.1rem;
+		}
+		.eep-pin-right {
+			right: -1.55rem;
 		}
 		/* A date that doesn't fit beside its title drops below it, still at
 		   the right margin. */
