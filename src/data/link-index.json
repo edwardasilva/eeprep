@@ -713,13 +713,6 @@
     "pages": ["advice/projects", "advice/projects/software"]
   },
   {
-    "url": "https://www.eplan.com/us-en/",
-    "title": "EPLAN",
-    "category": "Tools and project resources",
-    "summary": "Electrical design software for control panels and industrial wiring schematics.",
-    "pages": ["advice/getting-hired"]
-  },
-  {
     "url": "https://www.fsaeonline.com/",
     "title": "Formula SAE",
     "category": "Tools and project resources",
@@ -848,13 +841,6 @@
     "category": "Tools and project resources",
     "summary": "Python library for controlling lab instruments over GPIB, RS232, USB and Ethernet.",
     "pages": ["advice/projects/software"]
-  },
-  {
-    "url": "https://www.siemens.com/en-us/products/tia-portal/",
-    "title": "Siemens TIA Portal",
-    "category": "Tools and project resources",
-    "summary": "Siemens software for programming and configuring PLCs and industrial automation systems.",
-    "pages": ["advice/getting-hired"]
   },
   {
     "url": "https://www.solidworks.com/certifications",
@@ -1161,7 +1147,7 @@
     "title": "Handshake",
     "category": "Job search and referrals",
     "summary": "Job and internship platform that many universities use for student recruiting.",
-    "pages": ["advice/getting-hired", "help", "help/job-boards"]
+    "pages": ["help", "help/job-boards"]
   },
   {
     "url": "https://jobs.ieee.org/",
@@ -1189,7 +1175,7 @@
     "title": "Indeed",
     "category": "Job search and referrals",
     "summary": "General job search site for openings across employers and locations.",
-    "pages": ["advice/getting-hired", "help/job-boards"]
+    "pages": ["help/job-boards"]
   },
   {
     "url": "https://www.linkedin.com/help/linkedin/answer/a567083",
@@ -2026,7 +2012,7 @@
     "title": "r/ECE: Graduating with zero internships",
     "category": "Job search stories from students",
     "summary": "A graduate with projects, no internships: about 500 applications, 2 interviews.",
-    "pages": ["advice/getting-hired", "advice/getting-hired/first-internship"]
+    "pages": ["advice/getting-hired/first-internship"]
   },
   {
     "url": "https://www.reddit.com/r/ECE/comments/1q4oypq/how_to_get_internships_in_college_without_much/",
@@ -2058,13 +2044,6 @@
     "category": "Job search stories from students",
     "summary": "Thread on graduating without internships or projects and how to recover.",
     "pages": ["advice/getting-hired/first-internship"]
-  },
-  {
-    "url": "https://www.reddit.com/r/ElectricalEngineering/comments/1oyd4a7/how_much_does_gpa_matter_when_applying_for/",
-    "title": "r/ElectricalEngineering: How much GPA matters",
-    "category": "Job search stories from students",
-    "summary": "Thread on how much GPA matters when applying for internships and jobs.",
-    "pages": ["advice/getting-hired"]
   },
   {
     "url": "https://www.reddit.com/r/ElectricalEngineering/comments/1puvlji/how_to_not_waste_my_undergrad_2nd_year_with_no/",
@@ -2149,13 +2128,6 @@
     "pages": ["advice/getting-hired/first-internship"]
   },
   {
-    "url": "https://x.com/3184_farm_ridge/status/1986623534236406115",
-    "title": "X: @3184_farm_ridge on a junior's search",
-    "category": "Job search stories from students",
-    "summary": "A parent describes their junior EE student's internship search.",
-    "pages": ["advice/getting-hired"]
-  },
-  {
     "url": "https://x.com/ApplyBoltApp/status/2104728614407164037",
     "title": "X: @ApplyBoltApp on an Astranis internship",
     "category": "Job search stories from students",
@@ -2175,27 +2147,6 @@
     "category": "Job search stories from students",
     "summary": "Silicon carbide modules replacing silicon in inverters for faster switching.",
     "pages": ["advice/projects/hardware"]
-  },
-  {
-    "url": "https://x.com/gm16108/status/1989798011690783186",
-    "title": "X: @gm16108 on entry-level jobs",
-    "category": "Job search stories from students",
-    "summary": "An AI company parent describes the entry-level market and referring their child.",
-    "pages": ["advice/getting-hired"]
-  },
-  {
-    "url": "https://x.com/Gradient9/status/2017492024698732721",
-    "title": "X: @Gradient9 on a friend with no internship",
-    "category": "Job search stories from students",
-    "summary": "A student's EE friend at a more prestigious school has no internship.",
-    "pages": ["advice/getting-hired"]
-  },
-  {
-    "url": "https://x.com/HiddenCircuit/status/2030726124863467683",
-    "title": "X: @HiddenCircuit on 200 rejections",
-    "category": "Job search stories from students",
-    "summary": "An EE graduate describes 200-plus rejections and borrowing industrial software to learn.",
-    "pages": ["advice/getting-hired"]
   },
   {
     "url": "https://x.com/karanbhilatiya/status/2078038754368065816",
