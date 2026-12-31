@@ -794,6 +794,20 @@
     "pages": ["advice/getting-hired/career-paths"]
   },
   {
+    "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/",
+    "title": "MIT OCW: 6.152J Micro/Nano Processing Technology",
+    "category": "Tools and project resources",
+    "summary": "MIT's free undergraduate microfabrication course from 2005, with lecture notes and problem sets.",
+    "pages": ["advice/getting-hired/career-paths"]
+  },
+  {
+    "url": "https://theartofverification.com/verification-basics-course/",
+    "title": "The Art of Verification: Verification Basics course",
+    "category": "Tools and project resources",
+    "summary": "A free eight-lesson course on chip verification basics for students and new engineers.",
+    "pages": ["advice/getting-hired/career-paths"]
+  },
+  {
     "url": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/",
     "title": "MIT OCW: 6.302 Feedback Systems",
     "category": "Tools and project resources",
