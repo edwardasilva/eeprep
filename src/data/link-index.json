@@ -1882,20 +1882,6 @@
     "pages": ["advice/getting-hired/startups"]
   },
   {
-    "url": "https://news.ycombinator.com/item?id=46685912",
-    "title": "Hacker News: Emailing the CEO of a small startup",
-    "category": "Job search and referrals",
-    "summary": "A commenter knew several people hired after emailing the CEO of a small startup.",
-    "pages": ["advice/getting-hired/startups"]
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=46686128",
-    "title": "Hacker News: A Series A CEO on cold emails",
-    "category": "Job search and referrals",
-    "summary": "A Series A CEO says they reply to cold emails that do not look like spam.",
-    "pages": ["advice/getting-hired/startups"]
-  },
-  {
     "url": "https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-cold-out-reach-to-hiring-managers-part-2",
     "title": "interviewing.io: Cold outreach to hiring managers",
     "category": "Job search and referrals",
@@ -1987,17 +1973,17 @@
     "pages": ["advice/getting-hired/startups"]
   },
   {
-    "url": "https://www.reddit.com/r/jobsearchhacks/comments/1w2u07n/",
-    "title": "r/jobsearchhacks: The outbound method that's landed 4 people jobs",
-    "category": "Job search and referrals",
-    "summary": "Commenters on how repeated outreach to hiring managers backfires.",
-    "pages": ["advice/getting-hired/startups"]
-  },
-  {
     "url": "https://www.welcometothejungle.com/en/articles/contacting-employees-at-your-potential-workplace",
     "title": "Welcome to the Jungle: Contacting employees at a company",
     "category": "Job search and referrals",
     "summary": "How many people at one company to contact, and when.",
+    "pages": ["advice/getting-hired/startups"]
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=46686128",
+    "title": "Hacker News: A Series A CEO on cold emails",
+    "category": "Job search and referrals",
+    "summary": "A Series A CEO says they reply to cold emails that do not look like spam.",
     "pages": ["advice/getting-hired/startups"]
   },
   {
@@ -2286,13 +2272,6 @@
     "category": "Job search stories from students",
     "summary": "Laid-off engineer's auto-apply run: 5,000 applications, 20 interviews, same as by hand.",
     "pages": ["advice/getting-hired"]
-  },
-  {
-    "url": "https://www.reddit.com/r/Semiconductors/comments/1wmyx6a/cold_email/",
-    "title": "r/Semiconductors: Cold email",
-    "category": "Job search stories from students",
-    "summary": "Semiconductor engineers tell a student to use alumni instead of cold email.",
-    "pages": ["advice/getting-hired/startups"]
   },
   {
     "url": "https://www.reddit.com/r/bangalorejob/comments/1xtc96l/i_got_4_job_offers_with_one_simple_method/",
