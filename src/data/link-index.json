@@ -2402,13 +2402,6 @@
     "pages": ["advice/getting-hired/startups"]
   },
   {
-    "url": "https://www.glassdoor.com/Interview/index.htm",
-    "title": "Glassdoor: Interview questions and answers",
-    "category": "Interview prep",
-    "summary": "Interview questions and reports on the interview process, shared by candidates.",
-    "pages": ["advice/getting-hired/how-to-interview"]
-  },
-  {
     "url": "https://barrgroup.com/embedded-systems/how-to/c-volatile-keyword",
     "title": "Barr Group: How to use C's volatile keyword",
     "category": "Interview prep",
@@ -3331,14 +3324,14 @@
     "title": "r/ECE",
     "category": "Communities",
     "summary": "Subreddit for electrical and computer engineering students and professionals.",
-    "pages": ["advice/getting-hired/how-to-interview", "help"]
+    "pages": ["help"]
   },
   {
     "url": "https://www.reddit.com/r/ElectricalEngineering/",
     "title": "r/ElectricalEngineering",
     "category": "Communities",
     "summary": "Subreddit for electrical engineering questions, projects and career discussion.",
-    "pages": ["advice/getting-hired/how-to-interview", "help"]
+    "pages": ["help"]
   },
   {
     "url": "https://www.reddit.com/r/EngineeringResumes/",
