@@ -38,8 +38,8 @@
   "dependencies": {
     "@astrojs/markdown-remark": "7.3.10",
     "@astrojs/starlight": "0.43.1",
-    "@fontsource-variable/source-code-pro": "5.3.1",
-    "@fontsource-variable/source-serif-4": "5.3.1",
+    "@fontsource-variable/source-code-pro": "5.3.2",
+    "@fontsource-variable/source-serif-4": "5.3.2",
     "astro": "7.4.13",
     "github-slugger": "2.0.0",
     "katex": "0.19.1",
@@ -50,16 +50,16 @@
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@resvg/resvg-js": "2.6.2",
-    "eslint": "10.15.0",
-    "eslint-plugin-astro": "3.2.1",
-    "globals": "17.14.0",
-    "markdownlint-cli2": "0.24.2",
-    "playwright": "1.65.1",
-    "prettier": "3.10.1",
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
+    "globals": "17.15.1",
+    "markdownlint-cli2": "0.25.0",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.74.0",
-    "wrangler": "4.167.0"
+    "typescript-eslint": "8.77.0",
+    "wrangler": "4.177.0"
   },
   "overrides": {
     "katex": "$katex",
